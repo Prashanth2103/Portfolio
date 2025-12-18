@@ -1,0 +1,644 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Prashanth Harohalli Krishnappa — Data Analyst (UK). Commercial analytics, forecasting, BI dashboards. Python, SQL, Power BI." />
+  <meta name="robots" content="index,follow" />
+  <title>Prashanth H K | Data Analyst Portfolio</title>
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Prashanth H K | Data Analyst Portfolio" />
+  <meta property="og:description" content="Commercial analytics, forecasting, BI dashboards. Python, SQL, Power BI." />
+  <meta property="og:type" content="website" />
+
+  <!-- Simple favicon (optional) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1220'/%3E%3Cpath d='M18 42V22h10c7 0 12 4 12 10s-5 10-12 10H18zm7-6h3c4 0 6-2 6-4s-2-4-6-4h-3v8z' fill='%233b82f6'/%3E%3C/svg%3E" />
+
+  <style>
+    :root{
+      --bg:#0b1220;
+      --panel:#0f1a2e;
+      --muted:#94a3b8;
+      --text:#e5e7eb;
+      --brand:#3b82f6;
+      --brand2:#22c55e;
+      --ring:rgba(59,130,246,.35);
+      --border:rgba(148,163,184,.18);
+      --shadow: 0 10px 35px rgba(0,0,0,.35);
+      --radius: 18px;
+      --max: 1120px;
+    }
+    [data-theme="light"]{
+      --bg:#f6f7fb;
+      --panel:#ffffff;
+      --muted:#475569;
+      --text:#0f172a;
+      --brand:#2563eb;
+      --brand2:#16a34a;
+      --ring:rgba(37,99,235,.22);
+      --border:rgba(15,23,42,.10);
+      --shadow: 0 10px 25px rgba(2,6,23,.08);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      background: radial-gradient(1200px 700px at 20% -10%, rgba(59,130,246,.22), transparent 55%),
+                  radial-gradient(900px 600px at 100% 0%, rgba(34,197,94,.12), transparent 55%),
+                  var(--bg);
+      color:var(--text);
+      line-height:1.55;
+    }
+    a{color:inherit; text-decoration:none}
+    .wrap{max-width:var(--max); margin:0 auto; padding:24px;}
+    .nav{
+      position:sticky; top:0; z-index:50;
+      backdrop-filter: blur(10px);
+      background: linear-gradient(to bottom, rgba(15,26,46,.72), rgba(15,26,46,.18));
+      border-bottom:1px solid var(--border);
+    }
+    [data-theme="light"] .nav{
+      background: linear-gradient(to bottom, rgba(255,255,255,.78), rgba(255,255,255,.30));
+    }
+    .nav-inner{
+      max-width:var(--max); margin:0 auto; padding:14px 24px;
+      display:flex; align-items:center; justify-content:space-between; gap:14px;
+    }
+    .brand{
+      display:flex; align-items:center; gap:12px; font-weight:700; letter-spacing:.2px;
+    }
+    .logo{
+      width:38px; height:38px; border-radius:14px;
+      background: linear-gradient(135deg, rgba(59,130,246,.95), rgba(34,197,94,.75));
+      box-shadow: 0 10px 25px rgba(0,0,0,.25);
+    }
+    .nav-links{
+      display:flex; gap:14px; flex-wrap:wrap; justify-content:flex-end;
+      font-size:14px; color:var(--muted);
+    }
+    .nav-links a{padding:8px 10px; border-radius:12px; border:1px solid transparent}
+    .nav-links a:hover{border-color:var(--border); color:var(--text); background:rgba(148,163,184,.06)}
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      gap:10px; padding:10px 14px; border-radius:14px;
+      border:1px solid var(--border);
+      background: rgba(148,163,184,.06);
+      color:var(--text);
+      box-shadow:none;
+      font-weight:600;
+      cursor:pointer;
+      transition:.18s ease;
+    }
+    .btn:hover{transform: translateY(-1px); box-shadow: var(--shadow); border-color: rgba(59,130,246,.35)}
+    .btn.primary{
+      background: linear-gradient(135deg, rgba(59,130,246,.95), rgba(59,130,246,.55));
+      border-color: rgba(59,130,246,.55);
+    }
+    .btn.ghost{
+      background: transparent;
+    }
+    .pill{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:8px 12px; border-radius:999px;
+      border:1px solid var(--border);
+      background: rgba(148,163,184,.06);
+      color: var(--muted);
+      font-size:13px;
+    }
+    .hero{
+      padding:56px 0 28px;
+    }
+    .grid-hero{
+      display:grid;
+      grid-template-columns: 1.25fr .75fr;
+      gap:18px;
+      align-items:stretch;
+    }
+    @media (max-width: 900px){
+      .grid-hero{grid-template-columns:1fr; }
+      .nav-links{display:none}
+    }
+    .card{
+      border:1px solid var(--border);
+      border-radius: var(--radius);
+      background: linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.01));
+      box-shadow: var(--shadow);
+      padding:22px;
+    }
+    [data-theme="light"] .card{
+      background: linear-gradient(180deg, rgba(2,6,23,.02), rgba(2,6,23,.00));
+    }
+    h1{
+      margin: 10px 0 10px;
+      font-size: 42px;
+      line-height: 1.08;
+      letter-spacing:-.8px;
+    }
+    @media (max-width: 520px){ h1{font-size:34px} }
+    .sub{
+      color: var(--muted);
+      font-size:16px;
+      margin: 0 0 18px;
+      max-width: 65ch;
+    }
+    .cta-row{display:flex; gap:12px; flex-wrap:wrap; margin-top:14px}
+    .meta{
+      display:grid; gap:10px;
+      color: var(--muted);
+      font-size:14px;
+    }
+    .meta strong{color:var(--text)}
+    .section{padding:26px 0}
+    .section h2{
+      margin: 0 0 12px;
+      font-size:22px;
+      letter-spacing:-.2px;
+    }
+    .section p{margin:0; color:var(--muted)}
+    .kpis{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:12px;
+      margin-top:14px;
+    }
+    @media (max-width: 900px){
+      .kpis{grid-template-columns: 1fr; }
+    }
+    .kpi{
+      border:1px solid var(--border);
+      border-radius: 16px;
+      padding:14px;
+      background: rgba(148,163,184,.05);
+    }
+    .kpi .n{font-size:18px; font-weight:800; color:var(--text)}
+    .kpi .t{font-size:13px; color:var(--muted)}
+    .projects{
+      display:grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap:14px;
+      margin-top:14px;
+    }
+    .proj{
+      grid-column: span 6;
+      padding:18px;
+      border-radius: var(--radius);
+      border:1px solid var(--border);
+      background: rgba(148,163,184,.05);
+      position:relative;
+      overflow:hidden;
+    }
+    .proj:before{
+      content:"";
+      position:absolute; inset:-2px;
+      background: radial-gradient(420px 200px at 20% 0%, rgba(59,130,246,.22), transparent 55%),
+                  radial-gradient(420px 220px at 90% 10%, rgba(34,197,94,.14), transparent 55%);
+      pointer-events:none;
+      opacity:.9;
+    }
+    .proj > *{position:relative}
+    @media (max-width: 900px){ .proj{grid-column: span 12;} }
+    .proj h3{margin:0 0 8px; font-size:16px}
+    .proj .tagrow{display:flex; gap:8px; flex-wrap:wrap; margin:10px 0 0}
+    .tag{
+      font-size:12px; color:var(--muted);
+      border:1px solid var(--border);
+      background: rgba(2,6,23,.08);
+      padding:6px 10px; border-radius:999px;
+    }
+    [data-theme="light"] .tag{background: rgba(2,6,23,.03)}
+    .cols{
+      display:grid; grid-template-columns: 1fr 1fr; gap:14px; margin-top:14px;
+    }
+    @media (max-width: 900px){ .cols{grid-template-columns:1fr;} }
+    ul{margin:10px 0 0 18px; color:var(--muted)}
+    li{margin:6px 0}
+    .footer{
+      padding:28px 0 44px;
+      color: var(--muted);
+      font-size:14px;
+    }
+    .row{
+      display:flex; gap:12px; flex-wrap:wrap; align-items:center;
+    }
+    .tiny{font-size:12px; color:var(--muted)}
+    .sep{height:1px; background: var(--border); margin:18px 0}
+    .badge{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:8px 12px; border-radius:999px;
+      border:1px solid rgba(59,130,246,.35);
+      background: rgba(59,130,246,.10);
+      color: var(--text);
+      font-size:13px;
+      font-weight:650;
+    }
+    .dot{
+      width:8px; height:8px; border-radius:50%;
+      background: var(--brand);
+      box-shadow: 0 0 0 6px var(--ring);
+    }
+    .sr-only{position:absolute; left:-9999px}
+    .toast{
+      position: fixed;
+      bottom: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 10px 12px;
+      box-shadow: var(--shadow);
+      color: var(--muted);
+      font-size: 13px;
+      display:none;
+      z-index: 99;
+    }
+  </style>
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Person",
+    "name":"Prashanth Harohalli Krishnappa",
+    "jobTitle":"Data Analyst",
+    "address":{"@type":"PostalAddress","addressCountry":"GB"},
+    "alumniOf":[
+      {"@type":"CollegeOrUniversity","name":"University of Buckingham"}
+    ],
+    "knowsAbout":["SQL","Power BI","Python","Forecasting","Business Intelligence","Predictive Analytics","ETL","Stakeholder Reporting"]
+  }
+  </script>
+</head>
+
+<body data-theme="dark">
+  <header class="nav">
+    <div class="nav-inner">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <div style="font-size:14px; color:var(--muted); font-weight:600;">Portfolio</div>
+          <div style="margin-top:1px;">Prashanth H K</div>
+        </div>
+      </div>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <div class="row">
+        <button class="btn ghost" id="themeBtn" type="button" aria-label="Toggle theme">🌗 Theme</button>
+        <a class="btn primary" href="#contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="grid-hero">
+        <div class="card">
+          <span class="badge"><span class="dot" aria-hidden="true"></span> Open to Data Analyst / BI / Junior DS roles (UK)</span>
+          <h1>Data Analyst delivering forecasting, revenue & operational insights</h1>
+          <p class="sub">
+            I build stakeholder-ready analytics using <strong>Python</strong>, <strong>SQL</strong>, and <strong>Power BI</strong> —
+            turning raw data into decisions that improve performance in fast-paced commercial environments.
+          </p>
+
+          <div class="cta-row">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn" href="https://www.linkedin.com/in/prashanth-hk/" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a class="btn" href="https://github.com/Prashanth2103" target="_blank" rel="noopener">GitHub ↗</a>
+            
+          </div>
+
+          <div class="sep"></div>
+
+          <div class="kpis" aria-label="Highlights">
+            <div class="kpi">
+              <div class="n">~38%</div>
+              <div class="t">Faster reporting turnaround (SQL + BI workflow optimisation)</div>
+            </div>
+            <div class="kpi">
+              <div class="n">Forecasting</div>
+              <div class="t">ARIMA / Prophet for planning & decision support</div>
+            </div>
+            <div class="kpi">
+              <div class="n">Stakeholder-first</div>
+              <div class="t">Dashboards and insights used in commercial reviews</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="card">
+          <h2 style="margin:0 0 10px;">Quick Info</h2>
+          <div class="meta">
+            <div><strong>Location:</strong> Milton Keynes, UK</div>
+            <div><strong>Right to work:</strong> UK (Graduate / PSW)</div>
+            <div><strong>Current:</strong> Data Analyst — Soul Foods Group (Taco Bell)</div>
+            <div><strong>Education:</strong> MSc Applied Data Science (UK)</div>
+            <div><strong>Focus:</strong> Commercial analytics • BI • Forecasting • Predictive analytics</div>
+          </div>
+
+          <div class="sep"></div>
+
+          <!--<div class="pill">Recruiter tip: this page is built for quick screening (impact → proof → tools).</div>-->
+        </aside>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <h2>Flagship Projects</h2>
+      <p>Projects framed around business problems, outcomes, and the tools used to deliver measurable impact.</p>
+
+      <div class="projects">
+        <article class="proj">
+          <h3>Customer Segmentation & LTV Prediction</h3>
+          <p>
+            Built customer segmentation using RFM + clustering and developed an LTV prediction model to identify
+            high-value cohorts and support targeted retention and revenue strategies.
+          </p>
+          <ul>
+            <li>Designed outputs for commercial decision-making (actionable cohorts)</li>
+            <li>Modeling approach aligned to real stakeholder use-cases</li>
+          </ul>
+          <div class="tagrow">
+            <span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Power BI</span>
+            <span class="tag">XGBoost</span><span class="tag">Customer Analytics</span>
+          </div>
+        </article>
+
+        <article class="proj">
+          <h3>Retail Sales Forecasting & Decision Support</h3>
+          <p>
+            Developed time-series forecasting models to predict weekly sales, incorporating seasonality and promotions
+            to improve planning and reduce overstock/stockout risk.
+          </p>
+          <ul>
+            <li>Compared ARIMA / Prophet models with robust evaluation</li>
+            <li>Focused on decision ranges for operational use</li>
+          </ul>
+          <div class="tagrow">
+            <span class="tag">ARIMA</span><span class="tag">Prophet</span><span class="tag">Python</span>
+            <span class="tag">Power BI</span><span class="tag">Forecasting</span>
+          </div>
+        </article>
+
+        <article class="proj">
+          <h3>End-to-End ML Deployment (House Price Prediction API)</h3>
+          <p>
+            Built an end-to-end ML pipeline from data preparation to deployment with a REST API, containerisation,
+            and cloud hosting — demonstrating production-minded ML delivery.
+          </p>
+          <ul>
+            <li>REST API + Docker packaging for reproducibility</li>
+            <li>Deployment on AWS infrastructure</li>
+          </ul>
+          <div class="tagrow">
+            <span class="tag">Flask</span><span class="tag">Docker</span><span class="tag">AWS EC2</span>
+            <span class="tag">scikit-learn</span><span class="tag">MLOps basics</span>
+          </div>
+        </article>
+
+        <article class="proj">
+          <h3>NLP & Sentiment Analysis (BERT)</h3>
+          <p>
+            Built an NLP sentiment classification workflow for customer review text, focusing on practical
+            evaluation and insights for product/service improvement.
+          </p>
+          <ul>
+            <li>Text preprocessing + model evaluation</li>
+            <li>Outcome-focused insights, not just model scores</li>
+          </ul>
+          <div class="tagrow">
+            <span class="tag">NLP</span><span class="tag">BERT</span><span class="tag">Python</span>
+            <span class="tag">Text Analytics</span><span class="tag">Business Insights</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="sep"></div>
+      <!--<div class="tiny">
+        Tip: replace each project’s bullets with your exact metrics (accuracy/RMSE, time saved, adoption, usage).
+      </div>-->
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <h2>Experience</h2>
+      <p>Commercial analytics work with stakeholder reporting, dashboards, and data pipeline optimisation.</p>
+
+      <div class="cards-grid">
+        <article class="card project-card">
+        <div class="card-head">
+          <h3 style="margin:0 0 6px;">Data Analyst — Soul Foods Group (Taco Bell)</h3>
+          <div class="tiny">UK • Current</div>
+          <ul>
+            <li>Built and maintained executive <strong>Power BI</strong> dashboards tracking sales, KPIs, and operational performance.</li>
+            <li>Optimised <strong>SQL</strong>-based reporting workflows, reducing turnaround time by ~<strong>38%</strong>.</li>
+            <li>Delivered stakeholder-facing insights supporting pricing, promotions, and operational decisions.</li>
+            <li>Translated complex analysis into clear recommendations for non-technical teams.</li>
+          </ul>
+        </div></article>
+      
+         <div class="cards-grid">
+        <article class="card project-card">
+        <div class="card-head">
+          <h3 style="margin:0 0 6px;">Data Analyst Intern — Victoria Solutions</h3>
+          <div class="tiny">UK • June 2025 - Jul 2025</div>
+          <ul>
+            <li>Built automated Python-based ETL pipelines, reducing manual data preparation effort by 40%.</li>
+            <li>Developed forecasting and predictive models to support campaign planning, improving forecast accuracy by 17%.</li>
+            <li>Worked closely with business stakeholders to translate analytical outputs into insights supporting marketing and planning decisions.</li>
+          </ul>
+        </div></article>
+
+         <div class="cards-grid">
+        <article class="card project-card">
+        <div class="card-head">
+          <h3 style="margin:0 0 6px;">Business Intelligence Analyst Intern — Buckinghamshire council</h3>
+          <div class="tiny">UK • Sept 2024 - Nov 2024</div>
+          <ul>
+            <li>Developed automated Power BI dashboards and reporting pipelines to monitor public-sector operational metrics, reducing manual reporting effort by 30%.</li>
+            <li>Analysed historical and transactional data to identify inefficiencies and trends, contributing to £50k in estimated cost savings.</li>
+            <li>Produced stakeholder-ready insights and presentations to support data-driven policy and operational decisions.</li>
+          </ul>
+        </div></article>
+
+         <div class="cards-grid">
+        <article class="card project-card">
+        <div class="card-head">
+          <h3 style="margin:0 0 6px;">Machine Learning Engineer Intern - Prinston Smart Engineers</h3>
+          <div class="tiny">India • Feb 2023 - May 2023</div>
+          <ul>
+            <li>Built and evaluated CNN-based computer vision models for real-time object detection, achieving 93% model accuracy</li>
+            <li>Designed modular ML inference services using REST APIs to support scalable deployment.</li>
+            <li>Gained hands-on experience across model evaluation, optimisation, and production-oriented ML workflows.</li>
+          </ul>
+        </div></article>
+
+        
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <h2>Skills</h2>
+      <!--<p>Recruiter-optimised skill grouping: what you do, the tools you use, and what you deliver.</p>-->
+
+      <div class="cols">
+        <div class="card">
+          <h3 style="margin:0 0 10px;">Core (What I deliver)</h3>
+          <div class="tagrow">
+            <span class="tag">Commercial Analytics</span>
+            <span class="tag">Revenue & KPI Insights</span>
+            <span class="tag">Stakeholder Reporting</span>
+            <span class="tag">Business Intelligence</span>
+            <span class="tag">Forecasting</span>
+            <span class="tag">Predictive Analytics</span>
+            <span class="tag">ETL / Reporting Pipelines</span>
+          </div>
+
+          <div class="sep"></div>
+
+          <h3 style="margin:0 0 10px;">Technical</h3>
+          <div class="tagrow">
+            <span class="tag">SQL</span>
+            <span class="tag">Power BI</span>
+            <span class="tag">Python</span>
+            <span class="tag">Excel</span>
+            <span class="tag">Pandas / NumPy</span>
+            <span class="tag">scikit-learn</span>
+            <span class="tag">XGBoost</span>
+            <span class="tag">Statsmodels</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 style="margin:0 0 10px;">Toolbox</h3>
+          <ul>
+            <li><strong>BI:</strong> Power BI dashboards, DAX (if applicable), executive reporting</li>
+            <li><strong>Data:</strong> SQL querying, joins, window functions, pipeline optimisation</li>
+            <li><strong>ML:</strong> regression/classification, clustering, evaluation & validation</li>
+            <li><strong>Deployment:</strong> Flask APIs, Docker, AWS EC2 (project-based)</li>
+          </ul>
+          <div class="sep"></div>
+          <!--<div class="tiny">Keep skills clean and stable — LinkedIn and recruiters rank consistent signals higher.</div>-->
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <h2>About</h2>
+      <p class="sr-only">About section</p>
+
+      <div class="card">
+        <p style="margin:0; color:var(--muted);">
+          I’m a UK-based Data Analyst with an MSc in Applied Data Science and hands-on experience delivering
+          forecasting, business intelligence, and stakeholder-facing insights in commercial environments.
+          <br/><br/>
+          I work across the full analytics lifecycle: extracting and shaping data with SQL, analysing with Python,
+          and presenting clear decision support through Power BI dashboards used by stakeholders.
+          <br/><br/>
+          I’m targeting Data Analyst / BI Analyst / Junior Data Scientist roles where analytics directly supports
+          revenue, operations, and measurable business outcomes.
+        </p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <h2>Contact</h2>
+      <!--<p>Fastest way to reach me is via LinkedIn. Email is included for recruiter workflows.</p>-->
+
+      <div class="cols">
+        <div class="card">
+          <h3 style="margin:0 0 10px;">Let’s connect</h3>
+          <div class="row">
+            <a class="btn primary" href="https://www.linkedin.com/in/prashanth-hk/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
+            <a class="btn" href="https://github.com/Prashanth2103" target="_blank" rel="noopener">View GitHub ↗</a>
+            <!--<a class="btn" href="YOUR_CV_PDF_URL" target="_blank" rel="noopener">Download CV ↗</a>-->
+          </div>
+          <div class="sep"></div>
+          <div class="pill">Email: <span id="emailText">hkprashanth.2103@gmail.com</span></div>
+          <div class="pill">Phone: <span id="emailText">+44 07741536317</span></div>
+          <!--<div class="tiny" style="margin-top:10px;">Tip: add your CV as a PDF link once hosted (Drive/Dropbox/Notion/your domain).</div>-->
+        </div>
+
+        <div class="card">
+          <h3 style="margin:0 0 10px;">What I’m looking for</h3>
+          <ul>
+            <li>Data Analyst / BI Analyst / Junior Data Scientist roles in the UK</li>
+            <li>Commercial analytics, forecasting, KPI insights, stakeholder reporting</li>
+            <li>Teams that value clarity, impact, and business outcomes</li>
+          </ul>
+          <div class="sep"></div>
+          <!--<div class="tiny">This site is intentionally one-page for quick recruiter screening.</div>-->
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="sep"></div>
+      <div class="row" style="justify-content:space-between;">
+        <div>© <span id="year"></span> Prashanth Harohalli Krishnappa</div>
+        
+      </div>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast">Copied.</div>
+
+  <script>
+    // Theme toggle
+    const themeBtn = document.getElementById('themeBtn');
+    const saved = localStorage.getItem('theme');
+    if(saved) document.body.setAttribute('data-theme', saved);
+
+    themeBtn.addEventListener('click', () => {
+      const cur = document.body.getAttribute('data-theme') || 'dark';
+      const next = cur === 'dark' ? 'light' : 'dark';
+      document.body.setAttribute('data-theme', next);
+      localStorage.setItem('theme', next);
+      showToast(`Theme: ${next}`);
+    });
+
+    // Copy email
+    const copyEmailBtn = document.getElementById('copyEmailBtn');
+    const emailText = document.getElementById('hkprashanth.2103@gmail.com');
+
+    copyEmailBtn.addEventListener('click', async () => {
+      const email = (emailText.textContent || '').trim();
+      if(!email || email.includes("hkprashanth.2103@gmail.com")) {
+        showToast("Add your email first.");
+        return;
+      }
+      try{
+        await navigator.clipboard.writeText(email);
+        showToast("Email copied.");
+      }catch(e){
+        showToast("Copy not supported here.");
+      }
+    });
+
+    // Footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Toast
+    const toast = document.getElementById('toast');
+    let t;
+    function showToast(msg){
+      toast.textContent = msg;
+      toast.style.display = "block";
+      clearTimeout(t);
+      t = setTimeout(()=> toast.style.display="none", 1600);
+    }
+  </script>
+</body>
+</html>
